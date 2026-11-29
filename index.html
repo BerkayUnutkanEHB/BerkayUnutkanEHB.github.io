@@ -3,16 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Berkay Unutkan — Designer & Developer</title>
-<meta name="description" content="Portfolio van Berkay Unutkan — Multimedia & Creative Technology: UI/UX, branding, video & motion en web- en appontwikkeling. Open voor nieuwe kansen.">
+<title>Berkay Unutkan — Sports Content Creator & Multimedia Designer</title>
+<meta name="description" content="Sports content creator en multimedia designer uit België. 55M+ weergaven op voetbalcontent, persaccreditatie in de Champions League. Video, motion, design en web.">
 <meta name="theme-color" content="#f5f4f0">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23111'/%3E%3Crect x='4' y='24' width='56' height='18' fill='%23ff5a1f' transform='rotate(-8 32 32)'/%3E%3Ctext x='32' y='40' text-anchor='middle' font-family='Arial' font-weight='700' font-size='17' fill='%23fff' transform='rotate(-8 32 32)'%3EBRKY%3C/text%3E%3C/svg%3E">
 <!-- Social share preview (LinkedIn, WhatsApp, X…). Absolute URLs — update them if the site address changes. -->
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://berkayunutkanehb.github.io/">
 <meta property="og:locale" content="nl_BE">
-<meta property="og:title" content="Berkay Unutkan — Designer & Developer">
-<meta property="og:description" content="Portfolio van Berkay Unutkan — Multimedia & Creative Technology: UI/UX, branding, video & motion en web- en appontwikkeling. Open voor nieuwe kansen.">
+<meta property="og:title" content="Berkay Unutkan — Sports Content Creator & Multimedia Designer">
+<meta property="og:description" content="Sports content creator en multimedia designer uit België. 55M+ weergaven op voetbalcontent, persaccreditatie in de Champions League. Video, motion, design en web.">
 <meta property="og:image" content="https://berkayunutkanehb.github.io/og-image.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -203,6 +203,8 @@
   .play-badge { position: absolute; left: 16px; bottom: 16px; width: 42px; height: 42px; border-radius: 50%; display: grid; place-items: center; background: rgba(0,0,0,.55); color: #fff; font-size: 14px; z-index: 2; }
   .more-wrap { display: flex; justify-content: center; margin-top: 36px; }
   .more-btn[hidden] { display: none; }
+  .cs-yt { position: relative; aspect-ratio: 16/9; border-radius: 14px; overflow: hidden; background: #000; }
+  .cs-yt iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
   .cs-video { width: 100%; border-radius: 14px; background: #000; display: block; max-height: 70vh; }
   .cs-gallery video { border-radius: 12px; border: 1px solid var(--line); width: 100%; display: block; background: #000; }
   .cs-feats { margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 10px; }
@@ -213,7 +215,7 @@
   .t-pitch { background: linear-gradient(135deg, #0c5c2c, #1f8f45); } .t-hub { background: linear-gradient(135deg, #3a2a8a, #6c5ce7); }
   .t-tale { background: linear-gradient(135deg, #1a1a1a, #6b0f1a); } .t-zonien { background: linear-gradient(135deg, #1e6b3a, #7cc576); }
   .t-sw { background: linear-gradient(135deg, #000, #2b2b2b); } .t-info { background: linear-gradient(135deg, #3d7ea6, #6fb1d6); }
-  .t-house { background: linear-gradient(135deg, #5aa0c8, #cfe7f5); } .t-skill { background: linear-gradient(135deg, #2b3a9c, #ffc107); }
+  .t-house { background: linear-gradient(135deg, #5aa0c8, #cfe7f5); } .t-match { background: linear-gradient(135deg, #0b1a3a, #ff5a1f); } .t-skill { background: linear-gradient(135deg, #2b3a9c, #ffc107); }
 
   /* Timeline */
   .timeline { position: relative; padding-left: 36px; }
@@ -550,13 +552,14 @@
   <!-- MARQUEE -->
   <div class="marquee" aria-hidden="true">
     <div class="marquee-row" data-dir="1">
-      <span>UI / UX Design</span><em>✦</em><span class="o">Branding</span><em>✦</em><span>Video Editing</span><em>✦</em><span class="o">Motion</span><em>✦</em>
-      <span>UI / UX Design</span><em>✦</em><span class="o">Branding</span><em>✦</em><span>Video Editing</span><em>✦</em><span class="o">Motion</span><em>✦</em>
+      <span>Sports Content</span><em>✦</em><span class="o">Video Editing</span><em>✦</em><span>Motion</span><em>✦</em><span class="o">Matchday</span><em>✦</em>
+      <span>Sports Content</span><em>✦</em><span class="o">Video Editing</span><em>✦</em><span>Motion</span><em>✦</em><span class="o">Matchday</span><em>✦</em>
     </div>
     <div class="marquee-row" data-dir="-1">
-      <span class="o">Front-end</span><em>✦</em><span>Figma</span><em>✦</em><span class="o">Adobe CC</span><em>✦</em><span>Reels</span><em>✦</em>
-      <span class="o">Front-end</span><em>✦</em><span>Figma</span><em>✦</em><span class="o">Adobe CC</span><em>✦</em><span>Reels</span><em>✦</em>
+      <span class="o">Design</span><em>✦</em><span>Reels</span><em>✦</em><span class="o">Front-end</span><em>✦</em><span>Adobe CC</span><em>✦</em>
+      <span class="o">Design</span><em>✦</em><span>Reels</span><em>✦</em><span class="o">Front-end</span><em>✦</em><span>Adobe CC</span><em>✦</em>
     </div>
+  </div>
   </div>
 
   <!-- SHOWREEL: showreel.mp4 next to index.html. It has no sound track, so the "click for sound" hint is off (data-silent).
@@ -583,17 +586,16 @@
       <div class="about-grid">
         <div class="reveal"><p data-i18n="about.p1"></p><p data-i18n="about.p2"></p></div>
         <div class="stats reveal">
-          <div class="stat card-base"><b data-count="20">0</b><span data-i18n="stat.1"></span></div>
-          <div class="stat card-base"><b data-count="4">0</b><span data-i18n="stat.2"></span></div>
-          <div class="stat card-base"><b data-count="10" data-suffix="+">0</b><span data-i18n="stat.3"></span></div>
           <div class="stat card-base"><b data-count="55" data-suffix="M+">0</b><span data-i18n="stat.4"></span></div>
-        </div>
+          <div class="stat card-base"><b data-count="39" data-suffix="K+">0</b><span data-i18n="stat.5"></span></div>
+          <div class="stat card-base"><b data-count="22">0</b><span data-i18n="stat.1"></span></div>
+          <div class="stat card-base"><b data-count="4">0</b><span data-i18n="stat.2"></span></div>
       </div>
       <h3 class="why-title reveal" data-i18n="why.title"></h3>
       <div class="why">
-        <div class="why-card card-base reveal"><div class="why-ico">🌍</div><h3 data-i18n="why.1.t"></h3><p data-i18n="why.1.d"></p></div>
-        <div class="why-card card-base reveal"><div class="why-ico">🧩</div><h3 data-i18n="why.2.t"></h3><p data-i18n="why.2.d"></p></div>
-        <div class="why-card card-base reveal"><div class="why-ico">🚀</div><h3 data-i18n="why.3.t"></h3><p data-i18n="why.3.d"></p></div>
+        <div class="why-card card-base reveal"><div class="why-ico">📈</div><h3 data-i18n="why.1.t"></h3><p data-i18n="why.1.d"></p></div>
+        <div class="why-card card-base reveal"><div class="why-ico">🎙️</div><h3 data-i18n="why.2.t"></h3><p data-i18n="why.2.d"></p></div>
+        <div class="why-card card-base reveal"><div class="why-ico">🧩</div><h3 data-i18n="why.3.t"></h3><p data-i18n="why.3.d"></p></div>
       </div>
     </div>
   </section>
@@ -603,10 +605,10 @@
     <div class="wrap">
       <div class="sec-head reveal"><div><div class="sec-label mono">02 — <span data-i18n="svc.label"></span></div><h2 data-i18n="svc.title"></h2></div></div>
       <div class="services">
-        <div class="svc card-base reveal"><div class="num mono">01</div><div class="ico">✏️</div><h3 data-i18n="svc.1.t"></h3><p data-i18n="svc.1.d"></p><div class="tags"><span>Figma</span><span>Prototyping</span><span>User flows</span><span>Adobe XD</span></div></div>
-        <div class="svc card-base reveal"><div class="num mono">02</div><div class="ico">🎨</div><h3 data-i18n="svc.2.t"></h3><p data-i18n="svc.2.d"></p><div class="tags"><span>Photoshop</span><span>Illustrator</span><span>InDesign</span></div></div>
-        <div class="svc card-base reveal"><div class="num mono">03</div><div class="ico">🎬</div><h3 data-i18n="svc.3.t"></h3><p data-i18n="svc.3.d"></p><div class="tags"><span>Premiere Pro</span><span>After Effects</span><span>CapCut</span></div></div>
-        <div class="svc card-base reveal"><div class="num mono">04</div><div class="ico">💻</div><h3 data-i18n="svc.4.t"></h3><p data-i18n="svc.4.d"></p><div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>React</span><span>Swift</span></div></div>
+        <div class="svc card-base reveal"><div class="num mono">01</div><div class="ico">📱</div><h3 data-i18n="svc.1.t"></h3><p data-i18n="svc.1.d"></p><div class="tags"><span>Instagram</span><span>TikTok</span><span>YouTube</span><span>Trends</span></div></div>
+        <div class="svc card-base reveal"><div class="num mono">02</div><div class="ico">🎬</div><h3 data-i18n="svc.2.t"></h3><p data-i18n="svc.2.d"></p><div class="tags"><span>Premiere Pro</span><span>After Effects</span><span>CapCut</span><span>Interviews</span></div></div>
+        <div class="svc card-base reveal"><div class="num mono">03</div><div class="ico">🎨</div><h3 data-i18n="svc.3.t"></h3><p data-i18n="svc.3.d"></p><div class="tags"><span>Photoshop</span><span>Illustrator</span><span>Figma</span><span>Adobe XD</span></div></div>
+        <div class="svc card-base reveal"><div class="num mono">04</div><div class="ico">💻</div><h3 data-i18n="svc.4.t"></h3><p data-i18n="svc.4.d"></p><div class="tags"><span>HTML/CSS/JS</span><span>React</span><span>Swift</span></div></div>
       </div>
     </div>
   </section>
@@ -642,6 +644,7 @@
       <div class="sec-head reveal"><div><div class="sec-label mono">04 — <span data-i18n="nav.journey"></span></div><h2 data-i18n="journey.title"></h2></div></div>
       <div class="timeline" id="timeline">
         <div class="fill" id="tlFill"></div>
+        <div class="tl-item reveal"><div class="when mono">25.11.2026</div><h4 data-i18n="tl.0.t"></h4><p data-i18n="tl.0.d"></p></div>
         <div class="tl-item reveal"><div class="when mono">2026 — <span data-i18n="tl.now"></span></div><h4 data-i18n="tl.1.t"></h4><p data-i18n="tl.1.d"></p></div>
         <div class="tl-item reveal"><div class="when mono">2022 — 2026</div><h4 data-i18n="tl.2.t"></h4><p data-i18n="tl.2.d"></p></div>
         <div class="tl-item reveal"><div class="when mono"><span data-i18n="tl.3.when"></span> 2025</div><h4 data-i18n="tl.3.t"></h4><p data-i18n="tl.3.d"></p></div>
@@ -1086,6 +1089,82 @@
       "now.learn.v": "AI & creatieve tools", "now.work.v": "Voetbalcontent voor 39K+ volgers ⚽", "lvl.pro": "Professioneel" },
   };
   for (const l in I18N_CV) Object.assign(I18N[l], I18N_CV[l]);
+  // ====== Positioning: sports content ======
+  const I18N_SPORT = {
+    en: { "roles": ["Sports Content Creator", "Video Editor", "Motion Designer", "Multimedia Designer", "Front-end Developer"],
+      "hero.lead": "Sports content creator with a multimedia degree. My football content reached <strong>55M+ views</strong>, and I covered a <strong>Champions League</strong> match with press accreditation. I film, edit, design and build — from matchday to screen.",
+      "about.title": "From the stands to the screen.",
+      "about.p1": "I'm Berkay, a <strong>Multimedia & Creative Technology</strong> graduate who lives for football. I grew my own football page to <strong>39K+ followers</strong> and tens of millions of views, and I've stood pitchside with a press badge.",
+      "about.p2": "What makes me different: I don't only film and edit. I also design the visuals, the thumbnails and the websites around them. One person who can take a story from idea to published — fast.",
+      "stat.4": "Views in 90 days", "stat.5": "Followers",
+      "why.title": "Why work with me?",
+      "why.1.t": "Proven reach", "why.1.d": "55M+ views on Instagram and 33M+ on TikTok in 90 days. I know what makes people stop scrolling.",
+      "why.2.t": "On the ground", "why.2.d": "Press-accredited at the Champions League: interviews, vlog, edit and thumbnail — all done myself.",
+      "why.3.t": "Content + design + code", "why.3.d": "Video, graphics, web and app, in 4 languages. Less hand-offs, faster output.",
+      "svc.label": "What I do", "svc.title": "What I can do for you",
+      "svc.1.t": "Content & Social", "svc.1.d": "Short-form content, trend research and strategy that grows an audience.",
+      "svc.2.t": "Video & Motion", "svc.2.d": "Matchday vlogs, interviews, reels and motion graphics that keep people watching.",
+      "svc.3.t": "Graphic & UI Design", "svc.3.d": "Thumbnails, social visuals, branding and app interfaces.",
+      "svc.4.t": "Web & App", "svc.4.d": "Websites and apps built to show content at its best — like this one.",
+      "filter.video": "Video & content",
+      "tl.0.t": "Press accreditation — UEFA Champions League", "tl.0.d": "Shakhtar Donetsk – Fenerbahçe at Stamford Bridge, London. Interviews and a matchday vlog, filmed, edited and published on my own channels.",
+      "now.look.k": "Looking for", "now.look.v": "A role in sports content, video or social media" },
+    tr: { "roles": ["Spor İçerik Üreticisi", "Video Editörü", "Motion Tasarımcı", "Multimedya Tasarımcısı", "Front-end Geliştirici"],
+      "hero.lead": "Multimedya mezunu bir spor içerik üreticisiyim. Futbol içeriklerim <strong>55M+ izlenmeye</strong> ulaştı ve bir <strong>Şampiyonlar Ligi</strong> maçını basın akreditasyonuyla takip ettim. Çekiyorum, kurguluyorum, tasarlıyorum ve kodluyorum — maç gününden ekrana.",
+      "about.title": "Tribünden ekrana.",
+      "about.p1": "Ben Berkay, futbolla yaşayan bir <strong>Multimedia & Creative Technology</strong> mezunuyum. Kendi futbol sayfamı <strong>39K+ takipçiye</strong> ve on milyonlarca izlenmeye taşıdım, basın kartıyla saha kenarında durdum.",
+      "about.p2": "Beni farklı kılan: sadece çekip kurgulamıyorum. Görselleri, kapakları ve etrafındaki siteleri de ben tasarlıyorum. Bir hikâyeyi fikirden yayına tek başına, hızlıca taşıyabilen biriyim.",
+      "stat.4": "90 günde izlenme", "stat.5": "Takipçi",
+      "why.title": "Neden ben?",
+      "why.1.t": "Kanıtlanmış erişim", "why.1.d": "90 günde Instagram'da 55M+, TikTok'ta 33M+ izlenme. İnsanları kaydırmaktan neyin durdurduğunu biliyorum.",
+      "why.2.t": "Sahada", "why.2.d": "Şampiyonlar Ligi'nde basın akreditasyonu: röportaj, vlog, kurgu ve kapak — hepsi bende.",
+      "why.3.t": "İçerik + tasarım + kod", "why.3.d": "Video, grafik, web ve uygulama, 4 dilde. Daha az el değiştirme, daha hızlı sonuç.",
+      "svc.label": "Ne yapıyorum", "svc.title": "Senin için neler yapabilirim",
+      "svc.1.t": "İçerik & Sosyal medya", "svc.1.d": "Kitle büyüten kısa videolar, trend araştırması ve strateji.",
+      "svc.2.t": "Video & Motion", "svc.2.d": "Maç günü vlogları, röportajlar, reels ve izleyiciyi tutan motion grafikler.",
+      "svc.3.t": "Grafik & Arayüz tasarımı", "svc.3.d": "Kapak görselleri, sosyal medya görselleri, marka ve uygulama arayüzleri.",
+      "svc.4.t": "Web & Uygulama", "svc.4.d": "İçeriği en iyi şekilde gösteren siteler ve uygulamalar — bunun gibi.",
+      "filter.video": "Video & içerik",
+      "tl.0.t": "Basın akreditasyonu — UEFA Şampiyonlar Ligi", "tl.0.d": "Shakhtar Donetsk – Fenerbahçe, Stamford Bridge, Londra. Röportajlar ve maç günü vlogu; kendi kanallarımda çekip kurgulayıp yayınladım.",
+      "now.look.k": "Arıyorum", "now.look.v": "Spor içeriği, video ya da sosyal medyada bir pozisyon" },
+    fr: { "roles": ["Créateur de contenu sport", "Monteur vidéo", "Motion designer", "Designer multimédia", "Développeur front-end"],
+      "hero.lead": "Créateur de contenu sportif, diplômé en multimédia. Mes contenus foot ont dépassé <strong>55M de vues</strong>, et j'ai couvert un match de <strong>Ligue des champions</strong> avec une accréditation presse. Je filme, monte, conçois et développe — du jour de match à l'écran.",
+      "about.title": "De la tribune à l'écran.",
+      "about.p1": "Moi c'est Berkay, diplômé en <strong>Multimedia & Creative Technology</strong> et passionné de foot. J'ai fait grandir ma propre page foot jusqu'à <strong>39K+ abonnés</strong> et des dizaines de millions de vues, et j'ai été au bord du terrain avec un badge presse.",
+      "about.p2": "Ce qui me distingue : je ne fais pas que filmer et monter. Je conçois aussi les visuels, les miniatures et les sites autour. Une seule personne pour mener une histoire de l'idée à la publication — rapidement.",
+      "stat.4": "Vues en 90 jours", "stat.5": "Abonnés",
+      "why.title": "Pourquoi moi ?",
+      "why.1.t": "Une audience prouvée", "why.1.d": "55M+ vues sur Instagram et 33M+ sur TikTok en 90 jours. Je sais ce qui fait arrêter le scroll.",
+      "why.2.t": "Sur le terrain", "why.2.d": "Accrédité presse en Ligue des champions : interviews, vlog, montage et miniature — tout fait moi-même.",
+      "why.3.t": "Contenu + design + code", "why.3.d": "Vidéo, graphisme, web et app, en 4 langues. Moins d'intermédiaires, plus de rapidité.",
+      "svc.label": "Ce que je fais", "svc.title": "Ce que je peux faire pour vous",
+      "svc.1.t": "Contenu & réseaux", "svc.1.d": "Formats courts, veille des tendances et stratégie pour faire grandir une audience.",
+      "svc.2.t": "Vidéo & motion", "svc.2.d": "Vlogs de match, interviews, reels et motion design qui retiennent l'attention.",
+      "svc.3.t": "Graphisme & UI", "svc.3.d": "Miniatures, visuels pour les réseaux, identité visuelle et interfaces d'apps.",
+      "svc.4.t": "Web & app", "svc.4.d": "Des sites et apps qui mettent le contenu en valeur — comme celui-ci.",
+      "filter.video": "Vidéo & contenu",
+      "tl.0.t": "Accréditation presse — UEFA Ligue des champions", "tl.0.d": "Shakhtar Donetsk – Fenerbahçe à Stamford Bridge, Londres. Interviews et vlog de match, filmés, montés et publiés sur mes propres chaînes.",
+      "now.look.k": "Je cherche", "now.look.v": "Un poste en contenu sportif, vidéo ou réseaux sociaux" },
+    nl: { "roles": ["Sports Content Creator", "Video-editor", "Motion designer", "Multimediaontwerper", "Front-end developer"],
+      "hero.lead": "Sports content creator met een diploma multimedia. Mijn voetbalcontent haalde <strong>55M+ weergaven</strong> en ik versloeg een <strong>Champions League</strong>-wedstrijd met persaccreditatie. Ik film, monteer, ontwerp en bouw — van matchday tot scherm.",
+      "about.title": "Van de tribune tot het scherm.",
+      "about.p1": "Ik ben Berkay, afgestudeerd in <strong>Multimedia & Creative Technology</strong> en voetbalgek. Ik bouwde mijn eigen voetbalpagina uit tot <strong>39K+ volgers</strong> en tientallen miljoenen weergaven, en ik stond met een persbadge langs het veld.",
+      "about.p2": "Wat mij anders maakt: ik film en monteer niet alleen. Ik ontwerp ook de visuals, thumbnails en websites errond. Eén persoon die een verhaal van idee tot publicatie brengt — snel.",
+      "stat.4": "Weergaven in 90 dagen", "stat.5": "Volgers",
+      "why.title": "Waarom met mij werken?",
+      "why.1.t": "Bewezen bereik", "why.1.d": "55M+ weergaven op Instagram en 33M+ op TikTok in 90 dagen. Ik weet wat mensen doet stoppen met scrollen.",
+      "why.2.t": "Op het terrein", "why.2.d": "Persaccreditatie in de Champions League: interviews, vlog, montage en thumbnail — allemaal zelf gedaan.",
+      "why.3.t": "Content + design + code", "why.3.d": "Video, graphics, web en app, in 4 talen. Minder overdrachten, sneller resultaat.",
+      "svc.label": "Wat ik doe", "svc.title": "Wat ik voor jou kan doen",
+      "svc.1.t": "Content & Social", "svc.1.d": "Short-form content, trendonderzoek en strategie die een publiek laten groeien.",
+      "svc.2.t": "Video & Motion", "svc.2.d": "Matchday-vlogs, interviews, reels en motion graphics die mensen blijven kijken.",
+      "svc.3.t": "Grafisch & UI-design", "svc.3.d": "Thumbnails, socialmediavisuals, branding en app-interfaces.",
+      "svc.4.t": "Web & App", "svc.4.d": "Websites en apps die content op z'n best tonen — zoals deze.",
+      "filter.video": "Video & content",
+      "tl.0.t": "Persaccreditatie — UEFA Champions League", "tl.0.d": "Shakhtar Donetsk – Fenerbahçe in Stamford Bridge, Londen. Interviews en een matchday-vlog, gefilmd, gemonteerd en gepubliceerd op mijn eigen kanalen.",
+      "now.look.k": "Ik zoek", "now.look.v": "Een functie in sportcontent, video of social media" },
+  };
+  for (const l in I18N_SPORT) Object.assign(I18N[l], I18N_SPORT[l]);
 
   // ====== Projects ======
   // Imported from the old Adobe Portfolio. Files live in img/<folder>/.
@@ -1096,6 +1175,36 @@
   const P = (f, n) => `img/${f}/${n}`;
   const seq = (f, n, ext, pre = "") => Array.from({ length: n }, (_, i) => P(f, pre + String(i + 1).padStart(2, "0") + "." + ext));
   const PROJECTS = [
+    { title: "Matchday Reporter", kind: "video", cats: ["video", "design"], theme: "t-match", icon: "🎙️", year: "2026",
+      tags: ["Press accreditation", "Interviews", "Vlog", "Premiere Pro", "Thumbnail design"], img: P("matchday", "cover.jpg"),
+      youtube: "dUkFwcOetJc", link: "https://youtu.be/dUkFwcOetJc", linkLabel: "YouTube",
+      role: { en: "Press-accredited reporter — filming, interviews, edit & thumbnail", tr: "Akreditasyonlu muhabir — çekim, röportaj, kurgu & kapak",
+              fr: "Reporter accrédité — tournage, interviews, montage & miniature", nl: "Geaccrediteerd reporter — filmen, interviews, montage & thumbnail" },
+      sub: { en: "Champions League · Shakhtar – Fenerbahçe", tr: "Şampiyonlar Ligi · Shakhtar – Fenerbahçe", fr: "Ligue des champions · Shakhtar – Fenerbahçe", nl: "Champions League · Shakhtar – Fenerbahçe" },
+      desc: { en: "On 25 November I covered Shakhtar Donetsk – Fenerbahçe at Stamford Bridge in London with a UEFA Champions League press accreditation. I did interviews, filmed the whole matchday as a vlog, then edited it and designed the thumbnail myself.",
+              tr: "25 Kasım'da Londra'daki Stamford Bridge'de oynanan Shakhtar Donetsk – Fenerbahçe maçını UEFA Şampiyonlar Ligi basın akreditasyonuyla takip ettim. Röportajlar yaptım, tüm maç gününü vlog olarak çektim; kurguyu ve kapak tasarımını da kendim yaptım.",
+              fr: "Le 25 novembre, j'ai couvert Shakhtar Donetsk – Fenerbahçe à Stamford Bridge, Londres, avec une accréditation presse UEFA Ligue des champions. Interviews, vlog de toute la journée de match, puis montage et miniature réalisés moi-même.",
+              nl: "Op 25 november versloeg ik Shakhtar Donetsk – Fenerbahçe in Stamford Bridge, Londen, met een UEFA Champions League-persaccreditatie. Ik deed interviews, filmde de hele matchday als vlog en deed zelf de montage en het thumbnail-ontwerp." },
+      features: [
+        { en: "UEFA Champions League press accreditation", tr: "UEFA Şampiyonlar Ligi basın akreditasyonu", fr: "Accréditation presse UEFA Ligue des champions", nl: "UEFA Champions League-persaccreditatie" },
+        { en: "Interviews at the stadium", tr: "Stadyumda röportajlar", fr: "Interviews au stade", nl: "Interviews in het stadion" },
+        { en: "Matchday vlog: filmed and edited solo", tr: "Maç günü vlogu: tek başıma çekim ve kurgu", fr: "Vlog de match : tourné et monté seul", nl: "Matchday-vlog: solo gefilmd en gemonteerd" },
+        { en: "Thumbnail and title designed for YouTube", tr: "YouTube için kapak ve başlık tasarımı", fr: "Miniature et titre conçus pour YouTube", nl: "Thumbnail en titel ontworpen voor YouTube" } ] },
+
+    { title: "@2.berkay", kind: "video", cats: ["video"], theme: "t-match", icon: "⚽",
+      tags: ["Short-form", "Instagram", "TikTok", "Content strategy"], img: P("football", "cover.jpg"),
+      link: "https://www.instagram.com/2.berkay/", linkLabel: "Instagram",
+      role: { en: "Creator — concept, filming, editing, publishing", tr: "Üretici — fikir, çekim, kurgu, yayın", fr: "Créateur — concept, tournage, montage, publication", nl: "Creator — concept, filmen, montage, publicatie" },
+      sub: { en: "Football content · 55M+ views", tr: "Futbol içeriği · 55M+ izlenme", fr: "Contenu foot · 55M+ vues", nl: "Voetbalcontent · 55M+ weergaven" },
+      desc: { en: "My own football-focused social media page. In 90 days it grew to 39,000+ followers with 55M+ views on Instagram and 33M+ on TikTok. Every video is mine from concept to publishing: trend research, filming, editing and the strategy behind it.",
+              tr: "Kendi futbol odaklı sosyal medya sayfam. 90 günde 39.000+ takipçiye, Instagram'da 55M+ ve TikTok'ta 33M+ izlenmeye ulaştı. Her video fikirden yayına benim: trend araştırması, çekim, kurgu ve arkasındaki strateji.",
+              fr: "Ma propre page foot sur les réseaux. En 90 jours : 39 000+ abonnés, 55M+ vues sur Instagram et 33M+ sur TikTok. Chaque vidéo est de moi, du concept à la publication : veille, tournage, montage et stratégie.",
+              nl: "Mijn eigen voetbalgerichte socialmediapagina. In 90 dagen gegroeid tot 39.000+ volgers met 55M+ weergaven op Instagram en 33M+ op TikTok. Elke video is van mij, van concept tot publicatie: trendonderzoek, filmen, montage en de strategie erachter." },
+      features: [
+        { en: "55M+ views on Instagram in 90 days", tr: "90 günde Instagram'da 55M+ izlenme", fr: "55M+ vues sur Instagram en 90 jours", nl: "55M+ weergaven op Instagram in 90 dagen" },
+        { en: "33M+ views on TikTok", tr: "TikTok'ta 33M+ izlenme", fr: "33M+ vues sur TikTok", nl: "33M+ weergaven op TikTok" },
+        { en: "39K+ followers, grown organically", tr: "Organik büyüyen 39K+ takipçi", fr: "39K+ abonnés, croissance organique", nl: "39K+ volgers, organisch gegroeid" } ] },
+
     { title: "SkillShareBuddy", kind: "app", cats: ["design", "dev", "video"], theme: "t-skill", icon: "🤝", year: "2024–2025",
       tags: ["Swift", "Spring Boot", "MongoDB", "Adobe XD"], img: P("skillshare", "cover.jpg"),
       video: P("skillshare", "video.mp4"), preview: P("skillshare", "preview.mp4"), images: seq("skillshare", 5, "jpg"),
@@ -1394,7 +1503,7 @@
       el.dataset.cats = p.cats.join(" ");
       el.innerHTML = `
         <div class="thumb ${p.theme}">
-          ${p.img ? `<img src="${p.img}" alt="${p.title}" loading="lazy" decoding="async" class="cover">${p.video ? `<span class="play-badge">▶</span>` : ""}` : `
+          ${p.img ? `<img src="${p.img}" alt="${p.title}" loading="lazy" decoding="async" class="cover">${p.video || p.youtube ? `<span class="play-badge">▶</span>` : ""}` : `
           <div class="kind">${kind.toUpperCase()}</div>
           <div class="name">${p.title}<br>${p.sub[lang]}</div>
           <div class="phone"><div class="screen">${p.icon}</div></div>`}
@@ -1470,6 +1579,7 @@
           <div><small>${t("cs.tools")}</small><span>${p.tags.join(", ")}</span></div>
           ${p.year ? `<div><small>${t("cs.year")}</small><span>${p.year}</span></div>` : ""}
         </div>
+        ${p.youtube ? `<div class="cs-sec"><div class="cs-yt"><iframe src="https://www.youtube-nocookie.com/embed/${p.youtube}" title="${p.title}" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen loading="lazy"></iframe></div></div>` : ""}
         ${p.video ? `<div class="cs-sec"><video class="cs-video" src="${p.video}" poster="${p.img || ""}" controls playsinline preload="metadata"></video></div>` : ""}
         ${sec(t("cs.challenge"), L(p.challenge))}
         ${sec(t("cs.overview"), L(p.desc))}
@@ -1495,7 +1605,7 @@
     document.body.style.overflow = "hidden";
     track("Project open", { project: p.title });
   }
-  const closeModal = () => { modal.classList.remove("open"); document.body.style.overflow = ""; csEl.querySelectorAll("video").forEach(v => v.pause()); };
+  const closeModal = () => { modal.classList.remove("open"); document.body.style.overflow = ""; csEl.querySelectorAll("video").forEach(v => v.pause()); csEl.querySelectorAll(".cs-yt iframe").forEach(f => f.remove()); };
   document.getElementById("modalClose").onclick = closeModal;
   modal.addEventListener("click", e => { if (e.target === modal) closeModal(); });
   document.addEventListener("keydown", e => { if (e.key === "Escape") closeModal(); });
