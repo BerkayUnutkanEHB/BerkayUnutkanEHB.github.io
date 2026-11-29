@@ -346,26 +346,6 @@
   .photo-strip img { height: 240px; width: auto; border-radius: 14px; object-fit: cover; }
   @keyframes strip { to { transform: translateX(-50%); } }
 
-  /* ================= Penalty game ================= */
-  .game { padding: 30px; margin-top: 18px; display: grid; grid-template-columns: 1fr 1.4fr; gap: 30px; align-items: center; }
-  .game h3 { font-size: 24px; font-weight: 500; margin-bottom: 6px; }
-  .game p { color: var(--muted); }
-  .gscore { margin-top: 16px; font-size: 13px; color: var(--muted); }
-  .pitch { position: relative; aspect-ratio: 16/10; border-radius: 16px; overflow: hidden; user-select: none;
-    background: repeating-linear-gradient(90deg, #2f9e5b 0 12.5%, #2a9152 12.5% 25%); }
-  .pitch::after { content: ""; position: absolute; left: 8%; right: 8%; bottom: 0; height: 30%; border: 2px solid rgba(255,255,255,.55); border-bottom: 0; pointer-events: none; }
-  .goal { position: absolute; left: 18%; right: 18%; top: 10%; height: 50%; border: 5px solid #fff; border-bottom: 0; border-radius: 4px 4px 0 0; cursor: crosshair;
-    background: repeating-linear-gradient(0deg, rgba(255,255,255,.28) 0 1px, transparent 1px 12px), repeating-linear-gradient(90deg, rgba(255,255,255,.28) 0 1px, transparent 1px 12px); }
-  .keeper { position: absolute; left: 50%; top: 24%; height: 36%; width: 8%; transform: translateX(-50%); transform-origin: 50% 100%; pointer-events: none;
-    transition: left .35s cubic-bezier(.2,.8,.2,1), transform .35s cubic-bezier(.2,.8,.2,1); }
-  .kh { width: 70%; aspect-ratio: 1; margin: 0 auto; border-radius: 50%; background: #f1c27d; }
-  .kb { position: relative; height: 70%; margin-top: 4%; background: #ffd166; border-radius: 8px 8px 3px 3px; }
-  .kb::before { content: ""; position: absolute; left: -80%; right: -80%; top: 10%; height: 13%; background: #ffd166; border-radius: 6px; box-shadow: -4px 0 0 #fff, 4px 0 0 #fff; }
-  .ball { position: absolute; left: 50%; bottom: 7%; width: 32px; height: 32px; margin-left: -16px; font-size: 26px; line-height: 32px; text-align: center; pointer-events: none;
-    transition: transform .45s cubic-bezier(.2,.7,.3,1); }
-  .game-msg { position: absolute; inset: 0; display: grid; place-items: center; font-size: clamp(28px, 5vw, 52px); font-weight: 700; color: #fff; text-shadow: 0 4px 20px rgba(0,0,0,.4);
-    opacity: 0; transform: scale(.6); transition: opacity .3s, transform .3s cubic-bezier(.2,.8,.2,1); pointer-events: none; }
-  .game-msg.show { opacity: 1; transform: none; }
 
   /* ================= Case study modal ================= */
   .modal-box { max-width: 920px; padding: 0; }
@@ -426,7 +406,7 @@
   body.sound-on .i-snd-on { display: block; }
   body.sound-on .i-snd-off { display: none; }
 
-  @media (max-width: 960px) { .game, .why { grid-template-columns: 1fr; } }
+  @media (max-width: 960px) { .why { grid-template-columns: 1fr; } }
   @media (max-width: 640px) {
     .cs-banner.thumb { height: 200px; padding: 22px; }
     .cs-body { padding: 22px; }
@@ -716,15 +696,6 @@
       </div>
       <!-- Shows only when PHOTOS has images in the script -->
       <div class="photos-wrap reveal" id="photos"><h3 class="mono" data-i18n="photos.title"></h3><div class="photo-strip" id="photoStrip"></div></div>
-      <div class="game card-base reveal" id="game">
-        <div><h3 data-i18n="game.title"></h3><p data-i18n="game.hint"></p><div class="mono gscore" id="gscore"></div></div>
-        <div class="pitch" id="pitch">
-          <div class="goal"></div>
-          <div class="keeper" id="keeper"><div class="kh"></div><div class="kb"></div></div>
-          <div class="ball" id="ball">⚽</div>
-          <div class="game-msg" id="gmsg"></div>
-        </div>
-      </div>
     </div>
   </section>
 
@@ -986,8 +957,6 @@
       "why.3.t": "Fast learner", "why.3.d": "New tool, new workflow, new team — I pick it up quickly and ask the right questions.",
       "test.label": "Kind words", "test.title": "What people say",
       "setup.title": "My toolkit", "music.title": "On repeat", "photos.title": "Through my lens",
-      "game.title": "Half-time: take a penalty ⚽", "game.hint": "Click a spot in the goal to shoot. Corners are harder to save.",
-      "game.goal": "GOAL!", "game.saved": "Saved!", "game.score": "Goals", "game.shots": "Shots",
       "cs.role": "Role", "cs.type": "Type", "cs.tools": "Tools", "cs.year": "Year", "cs.overview": "Overview",
       "cs.challenge": "Challenge", "cs.process": "Process", "cs.result": "Result", "cs.gallery": "Screens", "cs.next": "Next project →",
       "steps.app": ["Research", "Wireframes", "UI design", "Development", "Testing"],
@@ -995,7 +964,7 @@
       "steps.video": ["Concept", "Footage", "Edit", "Sound & color", "Export"],
       "role.app": "Design & development", "role.design": "UI/UX design", "role.video": "Editing & motion",
       "cmd.ph": "Type a command or search…", "cmd.go": "Go to", "cmd.theme": "Toggle dark mode", "cmd.sound": "Toggle sound effects",
-      "cmd.lang": "Language", "cmd.copy": "Copy email address", "cmd.copied": "Copied!", "cmd.empty": "No results", "cmd.game": "Take a penalty",
+      "cmd.lang": "Language", "cmd.copy": "Copy email address", "cmd.copied": "Copied!", "cmd.empty": "No results",
       "form.sending": "Sending…", "form.ok": "Thanks! I'll get back to you soon.", "form.err": "Something went wrong — please email me directly.",
       "egg": "You found the secret 🎉", "foot.cmd": "Tip: press ⌘K", "foot.psst": "psst… type “brky”",
     },
@@ -1007,8 +976,6 @@
       "why.3.t": "Hızlı öğrenirim", "why.3.d": "Yeni araç, yeni iş akışı, yeni ekip — çabuk kavrar, doğru soruları sorarım.",
       "test.label": "Hakkımda söylenenler", "test.title": "Birlikte çalıştıklarım ne diyor",
       "setup.title": "Araç kutum", "music.title": "Sürekli çalan", "photos.title": "Objektifimden",
-      "game.title": "Devre arası: bir penaltı at ⚽", "game.hint": "Şut çekmek için kalede bir noktaya tıkla. Köşeleri kurtarmak daha zor.",
-      "game.goal": "GOL!", "game.saved": "Kurtardı!", "game.score": "Gol", "game.shots": "Şut",
       "cs.role": "Rolüm", "cs.type": "Tür", "cs.tools": "Araçlar", "cs.year": "Yıl", "cs.overview": "Genel bakış",
       "cs.challenge": "Problem", "cs.process": "Süreç", "cs.result": "Sonuç", "cs.gallery": "Ekranlar", "cs.next": "Sonraki proje →",
       "steps.app": ["Araştırma", "Wireframe", "Arayüz tasarımı", "Geliştirme", "Test"],
@@ -1016,7 +983,7 @@
       "steps.video": ["Konsept", "Çekim", "Kurgu", "Ses & renk", "Çıktı"],
       "role.app": "Tasarım & geliştirme", "role.design": "UI/UX tasarım", "role.video": "Kurgu & motion",
       "cmd.ph": "Bir komut yaz veya ara…", "cmd.go": "Git:", "cmd.theme": "Karanlık modu aç/kapat", "cmd.sound": "Ses efektlerini aç/kapat",
-      "cmd.lang": "Dil", "cmd.copy": "E-posta adresini kopyala", "cmd.copied": "Kopyalandı!", "cmd.empty": "Sonuç yok", "cmd.game": "Penaltı at",
+      "cmd.lang": "Dil", "cmd.copy": "E-posta adresini kopyala", "cmd.copied": "Kopyalandı!", "cmd.empty": "Sonuç yok",
       "form.sending": "Gönderiliyor…", "form.ok": "Teşekkürler! En kısa sürede dönüş yapacağım.", "form.err": "Bir sorun oluştu — lütfen doğrudan e-posta gönder.",
       "egg": "Sırrı buldun 🎉", "foot.cmd": "İpucu: ⌘K'ya bas", "foot.psst": "psst… “brky” yaz",
     },
@@ -1028,8 +995,6 @@
       "why.3.t": "J'apprends vite", "why.3.d": "Nouvel outil, nouveau workflow, nouvelle équipe — je m'adapte vite et je pose les bonnes questions.",
       "test.label": "Ils parlent de moi", "test.title": "Ce qu'on dit de moi",
       "setup.title": "Ma boîte à outils", "music.title": "En boucle", "photos.title": "À travers mon objectif",
-      "game.title": "Mi-temps : tirez un penalty ⚽", "game.hint": "Cliquez dans le but pour tirer. Les coins sont plus difficiles à arrêter.",
-      "game.goal": "BUT !", "game.saved": "Arrêté !", "game.score": "Buts", "game.shots": "Tirs",
       "cs.role": "Rôle", "cs.type": "Type", "cs.tools": "Outils", "cs.year": "Année", "cs.overview": "Aperçu",
       "cs.challenge": "Défi", "cs.process": "Processus", "cs.result": "Résultat", "cs.gallery": "Écrans", "cs.next": "Projet suivant →",
       "steps.app": ["Recherche", "Wireframes", "Design UI", "Développement", "Tests"],
@@ -1037,7 +1002,7 @@
       "steps.video": ["Concept", "Rushes", "Montage", "Son & étalonnage", "Export"],
       "role.app": "Design & développement", "role.design": "Design UI/UX", "role.video": "Montage & motion",
       "cmd.ph": "Tapez une commande ou cherchez…", "cmd.go": "Aller à", "cmd.theme": "Basculer le mode sombre", "cmd.sound": "Activer/désactiver les sons",
-      "cmd.lang": "Langue", "cmd.copy": "Copier l'adresse e-mail", "cmd.copied": "Copié !", "cmd.empty": "Aucun résultat", "cmd.game": "Tirer un penalty",
+      "cmd.lang": "Langue", "cmd.copy": "Copier l'adresse e-mail", "cmd.copied": "Copié !", "cmd.empty": "Aucun résultat",
       "form.sending": "Envoi…", "form.ok": "Merci ! Je vous réponds bientôt.", "form.err": "Un problème est survenu — écrivez-moi directement.",
       "egg": "Vous avez trouvé le secret 🎉", "foot.cmd": "Astuce : appuyez sur ⌘K", "foot.psst": "psst… tapez « brky »",
     },
@@ -1049,8 +1014,6 @@
       "why.3.t": "Snelle leerling", "why.3.d": "Nieuwe tool, nieuwe workflow, nieuw team — ik pik het snel op en stel de juiste vragen.",
       "test.label": "Wat anderen zeggen", "test.title": "Wat mensen zeggen",
       "setup.title": "Mijn toolkit", "music.title": "Op repeat", "photos.title": "Door mijn lens",
-      "game.title": "Rust: neem een penalty ⚽", "game.hint": "Klik in het doel om te schieten. Hoeken zijn moeilijker te stoppen.",
-      "game.goal": "GOAL!", "game.saved": "Gered!", "game.score": "Goals", "game.shots": "Schoten",
       "cs.role": "Rol", "cs.type": "Type", "cs.tools": "Tools", "cs.year": "Jaar", "cs.overview": "Overzicht",
       "cs.challenge": "Uitdaging", "cs.process": "Proces", "cs.result": "Resultaat", "cs.gallery": "Schermen", "cs.next": "Volgend project →",
       "steps.app": ["Onderzoek", "Wireframes", "UI-design", "Ontwikkeling", "Testen"],
@@ -1058,7 +1021,7 @@
       "steps.video": ["Concept", "Beeldmateriaal", "Montage", "Geluid & kleur", "Export"],
       "role.app": "Design & ontwikkeling", "role.design": "UI/UX-design", "role.video": "Montage & motion",
       "cmd.ph": "Typ een commando of zoek…", "cmd.go": "Ga naar", "cmd.theme": "Donkere modus aan/uit", "cmd.sound": "Geluidseffecten aan/uit",
-      "cmd.lang": "Taal", "cmd.copy": "E-mailadres kopiëren", "cmd.copied": "Gekopieerd!", "cmd.empty": "Geen resultaten", "cmd.game": "Penalty nemen",
+      "cmd.lang": "Taal", "cmd.copy": "E-mailadres kopiëren", "cmd.copied": "Gekopieerd!", "cmd.empty": "Geen resultaten",
       "form.sending": "Verzenden…", "form.ok": "Bedankt! Ik kom snel bij je terug.", "form.err": "Er ging iets mis — mail me rechtstreeks.",
       "egg": "Je hebt het geheim gevonden 🎉", "foot.cmd": "Tip: druk op ⌘K", "foot.psst": "psst… typ “brky”",
     },
@@ -1956,7 +1919,6 @@
       { label: t("cmd.copy"), hint: "✉", run: () => { navigator.clipboard && navigator.clipboard.writeText(CONTACT_EMAIL).then(() => toast(t("cmd.copied"))); } },
       { label: t("cmd.theme"), hint: "◐", run: () => document.getElementById("themeBtn").click() },
       { label: t("cmd.sound"), hint: "♪", run: () => setSound(!soundOn) },
-      { label: t("cmd.game"), hint: "⚽", run: () => goTo("game") },
       ...["tr", "en", "fr", "nl"].map(l => ({ label: `${t("cmd.lang")}: ${l.toUpperCase()}`, hint: l, run: () => applyLang(l) })),
     ];
   }
@@ -1987,40 +1949,6 @@
   document.querySelectorAll("[data-cmdk]").forEach(b => b.addEventListener("click", openCmd));
   const isMac = /Mac|iPhone|iPad/.test(navigator.platform || navigator.userAgent);
   langHooks.push(() => { if (!isMac) document.querySelectorAll("[data-cmdk]").forEach(b => b.textContent = b.textContent.replace("⌘", "Ctrl+")); });
-
-  // Penalty game
-  const pitch = document.getElementById("pitch"), goalEl = pitch.querySelector(".goal");
-  const keeper = document.getElementById("keeper"), ball = document.getElementById("ball"), gmsg = document.getElementById("gmsg");
-  let goals = 0, shots = 0, busy = false;
-  const gscore = () => document.getElementById("gscore").textContent = `${t("game.score")}: ${goals}  ·  ${t("game.shots")}: ${shots}`;
-  langHooks.push(gscore);
-  pitch.addEventListener("click", e => {
-    if (busy) return;
-    const g = goalEl.getBoundingClientRect();
-    if (e.clientX < g.left || e.clientX > g.right || e.clientY < g.top || e.clientY > g.bottom) return;
-    busy = true; shots++;
-    const rel = (e.clientX - g.left) / g.width, zone = rel < .36 ? 0 : rel > .64 ? 2 : 1;
-    const dive = Math.floor(Math.random() * 3);
-    const high = (e.clientY - g.top) / g.height < .3;             // top corners are harder to reach
-    const saved = dive === zone && !(zone !== 1 && high && Math.random() < .6);
-    const b = ball.getBoundingClientRect();
-    ball.style.transform = `translate(${e.clientX - (b.left + b.width / 2)}px, ${e.clientY - (b.top + b.height / 2)}px) scale(.6) rotate(540deg)`;
-    keeper.style.left = ["30%", "50%", "70%"][dive];
-    keeper.style.transform = `translateX(-50%) rotate(${[-55, 0, 55][dive]}deg)`;
-    blip(220, .08, .06, "triangle");
-    setTimeout(() => {
-      if (!saved) { goals++; blip(660, .15, .05, "square"); setTimeout(() => blip(990, .25, .05, "square"), 130); }
-      gmsg.textContent = saved ? t("game.saved") : t("game.goal");
-      gmsg.className = "game-msg show"; gscore();
-      if (!saved && goals % 3 === 0) confetti();
-    }, 450);
-    setTimeout(() => {
-      ball.style.transition = "none"; ball.style.transform = "";
-      keeper.style.left = "50%"; keeper.style.transform = "translateX(-50%)";
-      gmsg.className = "game-msg";
-      void ball.offsetWidth; ball.style.transition = ""; busy = false;
-    }, 1700);
-  });
 
   document.getElementById("year").textContent = new Date().getFullYear();
   applyLang(lang);
