@@ -215,7 +215,7 @@
   .t-pitch { background: linear-gradient(135deg, #0c5c2c, #1f8f45); } .t-hub { background: linear-gradient(135deg, #3a2a8a, #6c5ce7); }
   .t-tale { background: linear-gradient(135deg, #1a1a1a, #6b0f1a); } .t-zonien { background: linear-gradient(135deg, #1e6b3a, #7cc576); }
   .t-sw { background: linear-gradient(135deg, #000, #2b2b2b); } .t-info { background: linear-gradient(135deg, #3d7ea6, #6fb1d6); }
-  .t-house { background: linear-gradient(135deg, #5aa0c8, #cfe7f5); } .t-match { background: linear-gradient(135deg, #0b1a3a, #ff5a1f); } .t-skill { background: linear-gradient(135deg, #2b3a9c, #ffc107); }
+  .t-house { background: linear-gradient(135deg, #5aa0c8, #cfe7f5); } .t-lastcall { background: linear-gradient(135deg, #2a1838, #e8697a); } .t-match { background: linear-gradient(135deg, #0b1a3a, #ff5a1f); } .t-skill { background: linear-gradient(135deg, #2b3a9c, #ffc107); }
 
   /* Timeline */
   .timeline { position: relative; padding-left: 36px; }
@@ -584,7 +584,7 @@
         <div class="stats reveal">
           <div class="stat card-base"><b data-count="55" data-suffix="M+">0</b><span data-i18n="stat.4"></span></div>
           <div class="stat card-base"><b data-count="40" data-suffix="K+">0</b><span data-i18n="stat.5"></span></div>
-          <div class="stat card-base"><b data-count="22">0</b><span data-i18n="stat.1"></span></div>
+          <div class="stat card-base"><b data-count="23">0</b><span data-i18n="stat.1"></span></div>
           <div class="stat card-base"><b data-count="4">0</b><span data-i18n="stat.2"></span></div>
       </div>
       <h3 class="why-title reveal" data-i18n="why.title"></h3>
@@ -1042,6 +1042,10 @@
           "cs.features": "Kenmerken", "more.all": "Alle {n} projecten tonen", "more.less": "Minder tonen" },
   };
   for (const l in I18N_WORK) Object.assign(I18N[l], I18N_WORK[l]);
+  Object.assign(I18N.en, { "kind.game": "Game", "role.game": "Game design", "steps.game": ["Concept", "Rules", "Visual style", "Build", "Playtest"] });
+  Object.assign(I18N.tr, { "kind.game": "Oyun", "role.game": "Oyun tasarımı", "steps.game": ["Fikir", "Kurallar", "Görsel stil", "Yapım", "Oyun testi"] });
+  Object.assign(I18N.fr, { "kind.game": "Jeu", "role.game": "Game design", "steps.game": ["Concept", "Règles", "Style visuel", "Réalisation", "Tests de jeu"] });
+  Object.assign(I18N.nl, { "kind.game": "Game", "role.game": "Gamedesign", "steps.game": ["Concept", "Regels", "Visuele stijl", "Bouw", "Playtest"] });
   // ====== From the CV ======
   const I18N_CV = {
     en: { "loc": "Asse, Belgium", "roles": ["Multimedia Designer", "UI/UX Designer", "Video Editor", "Front-end Developer", "Digital Content Creator"], "stat.4": "Views on my content",
@@ -1206,6 +1210,24 @@
         { en: "55M+ views on Instagram in 90 days", tr: "90 günde Instagram'da 55M+ izlenme", fr: "55M+ vues sur Instagram en 90 jours", nl: "55M+ weergaven op Instagram in 90 dagen" },
         { en: "33M+ views on TikTok", tr: "TikTok'ta 33M+ izlenme", fr: "33M+ vues sur TikTok", nl: "33M+ weergaven op TikTok" },
         { en: "40K+ followers, grown organically", tr: "Organik büyüyen 40K+ takipçi", fr: "40K+ abonnés, croissance organique", nl: "40K+ volgers, organisch gegroeid" } ] },
+
+    { title: "Last Call: Check-In", kind: "game", cats: ["design", "dev"], theme: "t-lastcall", icon: "🎫", year: "2026",
+      tags: ["Game design", "React", "TypeScript", "Trailer"], img: P("lastcall", "cover.jpg"),
+      video: P("lastcall", "video.mp4"), poster: P("lastcall", "still.jpg"), preview: P("lastcall", "preview.mp4"),
+      images: [P("lastcall", "poster.jpg"), ...seq("lastcall", 6, "jpg")],
+      link: "https://berkayunutkan.be/last-call-check-in/", linkTop: true,
+      linkLabel: { en: "Play the game", tr: "Oyunu oyna", fr: "Jouer au jeu", nl: "Speel de game" },
+      role: { en: "Solo — concept, game design & production", tr: "Tek başıma — fikir, oyun tasarımı & yapım", fr: "Solo — concept, game design & production", nl: "Solo — concept, gamedesign & productie" },
+      sub: { en: "Browser game", tr: "Tarayıcı oyunu", fr: "Jeu sur navigateur", nl: "Browsergame" },
+      desc: { en: "You run the check-in desk of Kumru Air, a fictional airline, before the gate closes. Open the booking, check the ID, weigh the bag, spot what doesn't add up, then print the boarding pass or send the passenger to the right desk. Free to play on phone and desktop, in English and Turkish.",
+              tr: "Hayalî havayolu Kumru Air'in check-in kontuarı sende ve kapı kapanmak üzere. Rezervasyonu aç, kimliği kontrol et, bagajı tart, tutmayan şeyi yakala; sonra biniş kartını bas ya da yolcuyu doğru masaya yönlendir. Telefonda ve bilgisayarda ücretsiz, Türkçe ve İngilizce.",
+              fr: "Vous tenez le comptoir d'enregistrement de Kumru Air, une compagnie fictive, avant la fermeture de la porte. Ouvrez la réservation, vérifiez la pièce d'identité, pesez le bagage, repérez ce qui cloche, puis imprimez la carte d'embarquement ou orientez le passager. Gratuit sur mobile et ordinateur, en anglais et en turc.",
+              nl: "Jij bemant de incheckbalie van Kumru Air, een fictieve luchtvaartmaatschappij, voor de gate sluit. Open de boeking, controleer het ID, weeg de bagage, ontdek wat niet klopt en print de instapkaart of stuur de passagier naar de juiste balie. Gratis op gsm en computer, in het Engels en Turks." },
+      features: [
+        { en: "10-day career, daily shift, endless and rush hour", tr: "10 günlük kariyer, günlük vardiya, sonsuz mod ve yoğun saat", fr: "Carrière de 10 jours, service du jour, mode infini et heure de pointe", nl: "Carrière van 10 dagen, dagelijkse shift, endless en spitsuur" },
+        { en: "ID, face, weight and X-ray checks", tr: "Kimlik, yüz, ağırlık ve X-ray kontrolü", fr: "Contrôles d'identité, de visage, de poids et rayons X", nl: "Controle van ID, gezicht, gewicht en röntgen" },
+        { en: "Trade-offs between speed and accuracy", tr: "Hız ile doğruluk arasında kararlar", fr: "Des choix entre vitesse et précision", nl: "Afwegen tussen snelheid en nauwkeurigheid" },
+        { en: "Plays in the browser, no account needed", tr: "Tarayıcıda çalışır, hesap gerekmez", fr: "Dans le navigateur, sans compte", nl: "Speelt in de browser, zonder account" } ] },
 
     { title: "SkillShareBuddy", kind: "app", cats: ["design", "dev", "video"], theme: "t-skill", icon: "🤝", year: "2024–2025",
       tags: ["Swift", "Spring Boot", "MongoDB", "Adobe XD"], img: P("skillshare", "cover.jpg"),
@@ -1581,9 +1603,10 @@
           <div><small>${t("cs.tools")}</small><span>${p.tags.join(", ")}</span></div>
           ${p.year ? `<div><small>${t("cs.year")}</small><span>${p.year}</span></div>` : ""}
         </div>
+        ${p.linkTop ? `<div class="cs-actions" style="margin-bottom:28px"><a class="btn btn-primary" href="${p.link}" target="_blank" rel="noopener">▶ ${L(p.linkLabel)}</a></div>` : ""}
         ${p.youtube ? `<div class="cs-sec"><div class="cs-yt"><iframe src="https://www.youtube-nocookie.com/embed/${p.youtube}" title="${p.title}" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen loading="lazy"></iframe></div></div>` : ""}
         ${p.album ? `<div class="cs-sec"><h4>${t("cs.album")} · ${p.album.length}</h4><div class="album">${p.album.map((a, i) => `<button class="album-item" data-i="${i}" aria-label="${L(a.cap)}"><img src="${a.thumb}" alt="${L(a.cap)}" loading="lazy" decoding="async"></button>`).join("")}</div></div>` : ""}
-        ${p.video ? `<div class="cs-sec"><video class="cs-video" src="${p.video}" poster="${p.img || ""}" controls playsinline preload="metadata"></video></div>` : ""}
+        ${p.video ? `<div class="cs-sec"><video class="cs-video" src="${p.video}" poster="${p.poster || p.img || ""}" controls playsinline preload="metadata"></video></div>` : ""}
         ${sec(t("cs.challenge"), L(p.challenge))}
         ${sec(t("cs.overview"), L(p.desc))}
         ${p.features ? `<div class="cs-sec"><h4>${t("cs.features")}</h4><ul class="cs-feats">${p.features.map(f => `<li>${L(f)}</li>`).join("")}</ul></div>` : ""}
@@ -1593,7 +1616,7 @@
             ? `<video src="${s}" autoplay muted loop playsinline preload="metadata"></video>`
             : `<img src="${s}" alt="" loading="lazy" decoding="async">`).join("")}</div></div>` : ""}
         <div class="cs-actions">
-          ${p.link ? `<a class="btn btn-primary" href="${p.link}" target="_blank" rel="noopener">${p.linkLabel ? p.linkLabel + " ↗" : t("view")}</a>` : ""}
+          ${p.link ? `<a class="btn btn-primary" href="${p.link}" target="_blank" rel="noopener">${p.linkLabel ? L(p.linkLabel) + " ↗" : t("view")}</a>` : ""}
           ${(p.links || []).map(x => `<a class="btn btn-ghost" href="${x.url}" target="_blank" rel="noopener">${x.label} ↗</a>`).join("")}
           <button class="btn btn-ghost" id="csNext">${t("cs.next")}</button>
         </div>
