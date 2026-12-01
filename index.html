@@ -206,6 +206,7 @@
   .cs-yt { position: relative; aspect-ratio: 16/9; border-radius: 14px; overflow: hidden; background: #000; }
   .cs-yt iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
   .cs-video { width: 100%; border-radius: 14px; background: #000; display: block; max-height: 70vh; }
+  .cs-video.vertical { width: auto; max-width: 100%; aspect-ratio: 9/16; height: min(70vh, 640px); margin: 0 auto; }
   .cs-gallery video { border-radius: 12px; border: 1px solid var(--line); width: 100%; display: block; background: #000; }
   .cs-feats { margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 10px; }
   .cs-feats li { padding: 12px 14px 12px 34px; border: 1px solid var(--line); border-radius: 12px; position: relative; font-size: 14px; line-height: 1.45; }
@@ -215,7 +216,7 @@
   .t-pitch { background: linear-gradient(135deg, #0c5c2c, #1f8f45); } .t-hub { background: linear-gradient(135deg, #3a2a8a, #6c5ce7); }
   .t-tale { background: linear-gradient(135deg, #1a1a1a, #6b0f1a); } .t-zonien { background: linear-gradient(135deg, #1e6b3a, #7cc576); }
   .t-sw { background: linear-gradient(135deg, #000, #2b2b2b); } .t-info { background: linear-gradient(135deg, #3d7ea6, #6fb1d6); }
-  .t-house { background: linear-gradient(135deg, #5aa0c8, #cfe7f5); } .t-lastcall { background: linear-gradient(135deg, #2a1838, #e8697a); } .t-match { background: linear-gradient(135deg, #0b1a3a, #ff5a1f); } .t-skill { background: linear-gradient(135deg, #2b3a9c, #ffc107); }
+  .t-house { background: linear-gradient(135deg, #5aa0c8, #cfe7f5); } .t-bluff { background: linear-gradient(135deg, #2f0322, #fbcf3b); } .t-lastcall { background: linear-gradient(135deg, #2a1838, #e8697a); } .t-match { background: linear-gradient(135deg, #0b1a3a, #ff5a1f); } .t-skill { background: linear-gradient(135deg, #2b3a9c, #ffc107); }
 
   /* Timeline */
   .timeline { position: relative; padding-left: 36px; }
@@ -584,7 +585,7 @@
         <div class="stats reveal">
           <div class="stat card-base"><b data-count="55" data-suffix="M+">0</b><span data-i18n="stat.4"></span></div>
           <div class="stat card-base"><b data-count="40" data-suffix="K+">0</b><span data-i18n="stat.5"></span></div>
-          <div class="stat card-base"><b data-count="23">0</b><span data-i18n="stat.1"></span></div>
+          <div class="stat card-base"><b data-count="24">0</b><span data-i18n="stat.1"></span></div>
           <div class="stat card-base"><b data-count="4">0</b><span data-i18n="stat.2"></span></div>
       </div>
       <h3 class="why-title reveal" data-i18n="why.title"></h3>
@@ -1229,6 +1230,24 @@
         { en: "Trade-offs between speed and accuracy", tr: "Hız ile doğruluk arasında kararlar", fr: "Des choix entre vitesse et précision", nl: "Afwegen tussen snelheid en nauwkeurigheid" },
         { en: "Plays in the browser, no account needed", tr: "Tarayıcıda çalışır, hesap gerekmez", fr: "Dans le navigateur, sans compte", nl: "Speelt in de browser, zonder account" } ] },
 
+    { title: "Nice Bluff! / Salladım!", kind: "game", cats: ["design", "dev"], theme: "t-bluff", icon: "💬", year: "2026",
+      tags: ["Game design", "React", "WebSocket multiplayer", "Posters", "Trailer"], img: P("nicebluff", "cover.jpg"),
+      video: P("nicebluff", "video.mp4"), vertical: true, poster: P("nicebluff", "still.jpg"), preview: P("nicebluff", "preview.mp4"),
+      images: seq("nicebluff", 6, "jpg"),
+      link: "https://nice-bluff.onrender.com/", linkTop: true,
+      linkLabel: { en: "Play the game", tr: "Oyunu oyna", fr: "Jouer au jeu", nl: "Speel de game" },
+      role: { en: "Solo — concept, game design & production", tr: "Tek başıma — fikir, oyun tasarımı & yapım", fr: "Solo — concept, game design & production", nl: "Solo — concept, gamedesign & productie" },
+      sub: { en: "Multiplayer party game", tr: "Çok oyunculu parti oyunu", fr: "Jeu de soirée multijoueur", nl: "Multiplayer partygame" },
+      desc: { en: "Everyone gets the same strange question and invents an answer that sounds real. Then you hunt for the one true answer while your friends try to sell you theirs. For 3 to 8 friends, each on their own phone, in English and Turkish. No app, no account.",
+              tr: "Herkese aynı tuhaf soru geliyor ve herkes gerçek gibi duran bir cevap sallıyor. Sonra arkadaşların yalanlarını satmaya çalışırken sen tek doğru cevabı arıyorsun. 3-8 arkadaş, herkes kendi telefonundan, Türkçe ve İngilizce. Uygulama yok, hesap yok.",
+              fr: "Tout le monde reçoit la même question étrange et invente une réponse crédible. Ensuite, il faut trouver la seule vraie réponse pendant que vos amis tentent de vous vendre la leur. De 3 à 8 amis, chacun sur son téléphone, en anglais et en turc. Sans app ni compte.",
+              nl: "Iedereen krijgt dezelfde vreemde vraag en verzint een antwoord dat echt klinkt. Daarna zoek je het enige juiste antwoord terwijl je vrienden je het hunne proberen te verkopen. Voor 3 tot 8 vrienden, elk op de eigen gsm, in het Engels en Turks. Geen app, geen account." },
+      features: [
+        { en: "Live rooms for 3–8 players", tr: "3-8 kişilik canlı odalar", fr: "Salons en direct pour 3 à 8 joueurs", nl: "Live kamers voor 3–8 spelers" },
+        { en: "Write a bluff, find the truth, vote", tr: "Yalan yaz, doğruyu bul, oy ver", fr: "Bluffer, trouver la vérité, voter", nl: "Bluf, vind de waarheid, stem" },
+        { en: "Secret challenge: one answer must defend itself", tr: "Gizli sorgu: seçilen cevap kendini savunur", fr: "Défi secret : une réponse doit se défendre", nl: "Geheime uitdaging: een antwoord moet zich verdedigen" },
+        { en: "Points for the truth and for every friend you fool", tr: "Doğruyu bulana ve kandırdığın her arkadaşa puan", fr: "Des points pour la vérité et chaque ami dupé", nl: "Punten voor de waarheid en elke vriend die je beetneemt" } ] },
+
     { title: "SkillShareBuddy", kind: "app", cats: ["design", "dev", "video"], theme: "t-skill", icon: "🤝", year: "2024–2025",
       tags: ["Swift", "Spring Boot", "MongoDB", "Adobe XD"], img: P("skillshare", "cover.jpg"),
       video: P("skillshare", "video.mp4"), preview: P("skillshare", "preview.mp4"), images: seq("skillshare", 5, "jpg"),
@@ -1606,7 +1625,7 @@
         ${p.linkTop ? `<div class="cs-actions" style="margin-bottom:28px"><a class="btn btn-primary" href="${p.link}" target="_blank" rel="noopener">▶ ${L(p.linkLabel)}</a></div>` : ""}
         ${p.youtube ? `<div class="cs-sec"><div class="cs-yt"><iframe src="https://www.youtube-nocookie.com/embed/${p.youtube}" title="${p.title}" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen loading="lazy"></iframe></div></div>` : ""}
         ${p.album ? `<div class="cs-sec"><h4>${t("cs.album")} · ${p.album.length}</h4><div class="album">${p.album.map((a, i) => `<button class="album-item" data-i="${i}" aria-label="${L(a.cap)}"><img src="${a.thumb}" alt="${L(a.cap)}" loading="lazy" decoding="async"></button>`).join("")}</div></div>` : ""}
-        ${p.video ? `<div class="cs-sec"><video class="cs-video" src="${p.video}" poster="${p.poster || p.img || ""}" controls playsinline preload="metadata"></video></div>` : ""}
+        ${p.video ? `<div class="cs-sec"><video class="cs-video${p.vertical ? " vertical" : ""}" src="${p.video}" poster="${p.poster || p.img || ""}" controls playsinline preload="metadata"></video></div>` : ""}
         ${sec(t("cs.challenge"), L(p.challenge))}
         ${sec(t("cs.overview"), L(p.desc))}
         ${p.features ? `<div class="cs-sec"><h4>${t("cs.features")}</h4><ul class="cs-feats">${p.features.map(f => `<li>${L(f)}</li>`).join("")}</ul></div>` : ""}
