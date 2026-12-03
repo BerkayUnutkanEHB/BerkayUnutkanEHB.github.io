@@ -216,7 +216,7 @@
   .t-pitch { background: linear-gradient(135deg, #0c5c2c, #1f8f45); } .t-hub { background: linear-gradient(135deg, #3a2a8a, #6c5ce7); }
   .t-tale { background: linear-gradient(135deg, #1a1a1a, #6b0f1a); } .t-zonien { background: linear-gradient(135deg, #1e6b3a, #7cc576); }
   .t-sw { background: linear-gradient(135deg, #000, #2b2b2b); } .t-info { background: linear-gradient(135deg, #3d7ea6, #6fb1d6); }
-  .t-house { background: linear-gradient(135deg, #5aa0c8, #cfe7f5); } .t-bluff { background: linear-gradient(135deg, #2f0322, #fbcf3b); } .t-lastcall { background: linear-gradient(135deg, #2a1838, #e8697a); } .t-match { background: linear-gradient(135deg, #0b1a3a, #ff5a1f); } .t-skill { background: linear-gradient(135deg, #2b3a9c, #ffc107); }
+  .t-house { background: linear-gradient(135deg, #5aa0c8, #cfe7f5); } .t-gol { background: linear-gradient(135deg, #0c0d0b, #a8f02a); } .t-bluff { background: linear-gradient(135deg, #2f0322, #fbcf3b); } .t-lastcall { background: linear-gradient(135deg, #2a1838, #e8697a); } .t-match { background: linear-gradient(135deg, #0b1a3a, #ff5a1f); } .t-skill { background: linear-gradient(135deg, #2b3a9c, #ffc107); }
 
   /* Timeline */
   .timeline { position: relative; padding-left: 36px; }
@@ -585,7 +585,7 @@
         <div class="stats reveal">
           <div class="stat card-base"><b data-count="55" data-suffix="M+">0</b><span data-i18n="stat.4"></span></div>
           <div class="stat card-base"><b data-count="40" data-suffix="K+">0</b><span data-i18n="stat.5"></span></div>
-          <div class="stat card-base"><b data-count="24">0</b><span data-i18n="stat.1"></span></div>
+          <div class="stat card-base"><b data-count="25">0</b><span data-i18n="stat.1"></span></div>
           <div class="stat card-base"><b data-count="4">0</b><span data-i18n="stat.2"></span></div>
       </div>
       <h3 class="why-title reveal" data-i18n="why.title"></h3>
@@ -619,6 +619,7 @@
           <button class="active" data-f="all" data-i18n="filter.all"></button>
           <button data-f="design" data-i18n="filter.design"></button>
           <button data-f="dev" data-i18n="filter.dev"></button>
+          <button data-f="games" data-i18n="filter.games"></button>
           <button data-f="video" data-i18n="filter.video"></button>
         </div>
       </div>
@@ -794,7 +795,7 @@
       "svc.3.t": "Video & Motion", "svc.3.d": "Reels, short-form edits and motion graphics that keep people watching.",
       "svc.4.t": "Front-end Development", "svc.4.d": "Responsive websites and interactive pages — like this one.",
       "work.label": "Selected work", "work.title": "Projects",
-      "filter.all": "All", "filter.design": "Design", "filter.dev": "Development", "filter.video": "Video",
+      "filter.all": "All", "filter.design": "Design", "filter.dev": "Development", "filter.games": "Games", "filter.video": "Video",
       "kind.app": "App", "kind.design": "Design", "kind.video": "Video", "view": "View project ↗",
       "journey.title": "Experience & education", "tl.now": "Present",
       "tl.1.t": "Video & design projects", "tl.1.d": "Reels, edits and visuals for social media and personal projects.",
@@ -836,7 +837,7 @@
       "svc.3.t": "Video & Motion", "svc.3.d": "İzleyeni ekranda tutan reels, kısa videolar ve motion grafikler.",
       "svc.4.t": "Front-end Geliştirme", "svc.4.d": "Bunun gibi duyarlı web siteleri ve etkileşimli sayfalar.",
       "work.label": "Seçili işler", "work.title": "Projeler",
-      "filter.all": "Tümü", "filter.design": "Tasarım", "filter.dev": "Geliştirme", "filter.video": "Video",
+      "filter.all": "Tümü", "filter.design": "Tasarım", "filter.dev": "Geliştirme", "filter.games": "Oyunlar", "filter.video": "Video",
       "kind.app": "Uygulama", "kind.design": "Tasarım", "kind.video": "Video", "view": "Projeyi gör ↗",
       "journey.title": "Deneyim & eğitim", "tl.now": "Günümüz",
       "tl.1.t": "Video & tasarım projeleri", "tl.1.d": "Sosyal medya ve kişisel projeler için reels, kurgu ve görseller.",
@@ -878,7 +879,7 @@
       "svc.3.t": "Vidéo & motion", "svc.3.d": "Reels, formats courts et motion design qui captent l'attention.",
       "svc.4.t": "Développement front-end", "svc.4.d": "Sites responsives et pages interactives — comme celle-ci.",
       "work.label": "Projets sélectionnés", "work.title": "Projets",
-      "filter.all": "Tous", "filter.design": "Design", "filter.dev": "Développement", "filter.video": "Vidéo",
+      "filter.all": "Tous", "filter.design": "Design", "filter.dev": "Développement", "filter.games": "Jeux", "filter.video": "Vidéo",
       "kind.app": "Appli", "kind.design": "Design", "kind.video": "Vidéo", "view": "Voir le projet ↗",
       "journey.title": "Expérience & formation", "tl.now": "Aujourd'hui",
       "tl.1.t": "Projets vidéo & design", "tl.1.d": "Reels, montages et visuels pour les réseaux sociaux et des projets personnels.",
@@ -920,7 +921,7 @@
       "svc.3.t": "Video & motion", "svc.3.d": "Reels, korte video's en motion graphics die de aandacht vasthouden.",
       "svc.4.t": "Front-end development", "svc.4.d": "Responsieve websites en interactieve pagina's — zoals deze.",
       "work.label": "Geselecteerd werk", "work.title": "Projecten",
-      "filter.all": "Alle", "filter.design": "Design", "filter.dev": "Development", "filter.video": "Video",
+      "filter.all": "Alle", "filter.design": "Design", "filter.dev": "Development", "filter.games": "Games", "filter.video": "Video",
       "kind.app": "App", "kind.design": "Design", "kind.video": "Video", "view": "Bekijk project ↗",
       "journey.title": "Ervaring & opleiding", "tl.now": "Heden",
       "tl.1.t": "Video- & designprojecten", "tl.1.d": "Reels, edits en visuals voor social media en eigen projecten.",
@@ -1162,7 +1163,7 @@
 
   // ====== Projects ======
   // Imported from the old Adobe Portfolio. Files live in img/<folder>/.
-  // cats: which filters it shows under (design / dev / video). kind: app | design | web | video | 3d.
+  // cats: which filters it shows under (design / dev / games / video). kind: app | design | web | video | 3d.
   // Fields: img (cover), images (gallery: .jpg/.png or .mp4 loops), video (full video in the popup),
   // preview (short muted clip on card hover), link + linkLabel (button in the popup),
   // role, challenge, features [ {en,tr,fr,nl}, ... ]
@@ -1212,7 +1213,25 @@
         { en: "33M+ views on TikTok", tr: "TikTok'ta 33M+ izlenme", fr: "33M+ vues sur TikTok", nl: "33M+ weergaven op TikTok" },
         { en: "40K+ followers, grown organically", tr: "Organik büyüyen 40K+ takipçi", fr: "40K+ abonnés, croissance organique", nl: "40K+ volgers, organisch gegroeid" } ] },
 
-    { title: "Last Call: Check-In", kind: "game", cats: ["design", "dev"], theme: "t-lastcall", icon: "🎫", year: "2026",
+    { title: "Gol Girseydi", kind: "game", cats: ["games", "dev", "design", "video"], theme: "t-gol", icon: "⚽", year: "2026",
+      tags: ["Football games", "Web app / PWA", "Live data", "Online rooms", "Posters", "Promo video"], img: P("gol", "cover.jpg"),
+      video: P("gol", "video.mp4"), vertical: true, poster: P("gol", "still.jpg"), preview: P("gol", "preview.mp4"),
+      images: seq("gol", 6, "jpg"),
+      link: "https://berkayunutkan.be/golgirseydi/", linkTop: true,
+      linkLabel: { en: "Play the games", tr: "Oyunları oyna", fr: "Jouer aux jeux", nl: "Speel de games" },
+      role: { en: "Solo — concept, game design, development & promotion", tr: "Tek başıma — fikir, oyun tasarımı, geliştirme & tanıtım", fr: "Solo — concept, game design, développement & promotion", nl: "Solo — concept, gamedesign, development & promotie" },
+      sub: { en: "14 Süper Lig football games in one place", tr: "14 Süper Lig oyunu tek yerde", fr: "14 jeux de foot Süper Lig au même endroit", nl: "14 Süper Lig-voetbalgames op één plek" },
+      desc: { en: "A free football game hub for Turkish Süper Lig fans: 14 games, 5,690 players and 38 clubs from 1990 to today, plus the live league table. A new daily puzzle every midnight, and online rooms to play against a friend. It runs in the browser and can be added to the home screen like an app. No account needed. I also made the posters and the promo video for @golgirseydi.",
+              tr: "Süper Lig taraftarları için ücretsiz bir futbol oyunları merkezi: 14 oyun, 1990'dan bugüne 5.690 futbolcu ve 38 kulüp, bir de canlı puan durumu. Her gece yarısı yeni bir günlük bulmaca, arkadaşınla oynamak için online odalar. Tarayıcıda çalışıyor, uygulama gibi ana ekrana eklenebiliyor. Üyelik yok. @golgirseydi için afişleri ve tanıtım videosunu da ben yaptım.",
+              fr: "Un hub gratuit de jeux de foot pour les fans de Süper Lig turque : 14 jeux, 5 690 joueurs et 38 clubs de 1990 à aujourd'hui, plus le classement en direct. Un nouveau défi chaque jour à minuit, et des salons en ligne pour jouer contre un ami. Tout tourne dans le navigateur et s'ajoute à l'écran d'accueil comme une app. Sans compte. J'ai aussi créé les affiches et la vidéo promo pour @golgirseydi.",
+              nl: "Een gratis hub met voetbalgames voor fans van de Turkse Süper Lig: 14 games, 5.690 spelers en 38 clubs van 1990 tot nu, plus de live stand. Elke middernacht een nieuwe dagpuzzel, en online kamers om tegen een vriend te spelen. Het draait in de browser en kan als app op het beginscherm. Geen account nodig. Ik maakte ook de posters en de promovideo voor @golgirseydi." },
+      features: [
+        { en: "14 games: Heat Map, Career, Missing XI, Surname, Who Is It?, XOX, Penalty…", tr: "14 oyun: Isı Haritası, Kariyer, Eksik 11, Soyadı, Kim Bu?, XOX, Penaltı…", fr: "14 jeux : Carte de chaleur, Carrière, Onze manquant, Nom de famille, Qui est-ce ?, XOX, Penalty…", nl: "14 games: Heatmap, Carrière, Ontbrekende 11, Achternaam, Wie is het?, XOX, Penalty…" },
+        { en: "Player database of 5,690 players built from Wikidata and Wikipedia", tr: "Wikidata ve Wikipedia'dan kurulan 5.690 futbolculuk veri", fr: "Base de 5 690 joueurs construite à partir de Wikidata et Wikipédia", nl: "Database van 5.690 spelers opgebouwd uit Wikidata en Wikipedia" },
+        { en: "Live league table and fixtures", tr: "Canlı puan durumu ve fikstür", fr: "Classement et calendrier en direct", nl: "Live stand en speelschema" },
+        { en: "Daily puzzle, XP, levels and badges", tr: "Günlük bulmaca, XP, seviye ve rozetler", fr: "Défi du jour, XP, niveaux et badges", nl: "Dagpuzzel, XP, levels en badges" },
+        { en: "Online rooms: beat your friend", tr: "Online oda: arkadaşını yen", fr: "Salons en ligne : battez votre ami", nl: "Online kamers: versla je vriend" } ] },
+    { title: "Last Call: Check-In", kind: "game", cats: ["games", "design", "dev"], theme: "t-lastcall", icon: "🎫", year: "2026",
       tags: ["Game design", "React", "TypeScript", "Trailer"], img: P("lastcall", "cover.jpg"),
       video: P("lastcall", "video.mp4"), poster: P("lastcall", "still.jpg"), preview: P("lastcall", "preview.mp4"),
       images: [P("lastcall", "poster.jpg"), ...seq("lastcall", 6, "jpg")],
@@ -1230,7 +1249,7 @@
         { en: "Trade-offs between speed and accuracy", tr: "Hız ile doğruluk arasında kararlar", fr: "Des choix entre vitesse et précision", nl: "Afwegen tussen snelheid en nauwkeurigheid" },
         { en: "Plays in the browser, no account needed", tr: "Tarayıcıda çalışır, hesap gerekmez", fr: "Dans le navigateur, sans compte", nl: "Speelt in de browser, zonder account" } ] },
 
-    { title: "Nice Bluff! / Salladım!", kind: "game", cats: ["design", "dev"], theme: "t-bluff", icon: "💬", year: "2026",
+    { title: "Nice Bluff! / Salladım!", kind: "game", cats: ["games", "design", "dev"], theme: "t-bluff", icon: "💬", year: "2026",
       tags: ["Game design", "React", "WebSocket multiplayer", "Posters", "Trailer"], img: P("nicebluff", "cover.jpg"),
       video: P("nicebluff", "video.mp4"), vertical: true, poster: P("nicebluff", "still.jpg"), preview: P("nicebluff", "preview.mp4"),
       images: seq("nicebluff", 6, "jpg"),
